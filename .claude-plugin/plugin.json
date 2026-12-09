@@ -1,0 +1,10 @@
+{
+  "name": "chat-tts",
+  "version": "0.2.1",
+  "description": "Claude の返答を Antigravity chat-tts と同じ仕様（AivisSpeech/VOICEVOX ほか、辞書・整形・設定ペイン）で読み上げる",
+  "author": {
+    "name": "sukesan666"
+  },
+  "repository": "https://github.com/sukesan666/cloud-chat-tts",
+  "types": "./types/index.d.ts"
+}

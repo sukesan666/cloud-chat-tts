@@ -1,0 +1,14 @@
+{
+  "name": "cloud-chat-tts",
+  "description": "Claude Code の返答を日本語で読み上げるプラグイン",
+  "owner": {
+    "name": "sukesan666"
+  },
+  "plugins": [
+    {
+      "name": "chat-tts",
+      "source": "./",
+      "description": "AivisSpeech・VOICEVOX ほか対応の自動読み上げ"
+    }
+  ]
+}
